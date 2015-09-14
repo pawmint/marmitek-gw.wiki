@@ -1,4 +1,5 @@
-# The mochad_reader.py creates a socket to listen to mochad, pulls and gathers the data
+The mochad_reader.py creates a socket to listen to mochad, pulls and gathers the data
+
 
 **def _init() :** 
 defines a socket "Sock" to the given Mochad IP & Port
