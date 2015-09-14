@@ -5,11 +5,17 @@ Takes the raw signal of any sensor as an input. If signal is a door sensor type 
 
 For example, it returns:
 
-''' 
-{   'type':'event'
-    'sensor':'sensor1:sensor2:sensor3'
-    'sensorKind':'door'
-    'value': 'ON'
-    'date': wednesday 3 june 2015 17:48 } '''
+```
+{
+   'type':'event'
 
+    'sensor':'sensor1:sensor2:sensor3'
+
+    'sensorKind':'door'
+
+    'value': 'ON'
+
+    'date': wednesday 3 june 2015 17:48 
+
+} 
 ```
