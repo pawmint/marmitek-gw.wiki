@@ -5,7 +5,7 @@ defines a socket "Sock" to the given Mochad IP & Port
     MOCHADHOST = "127.0.0.1" #network address
     MOCHADPORT = 1099 #network port
 
-**def read_from_mochad() : **
+**def read_from_mochad() :**
 recieves and organizes the signals recieved from the socket
 
 **def gather_data(signal, timezone) :** 
